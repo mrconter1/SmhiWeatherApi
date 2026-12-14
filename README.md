@@ -4,6 +4,14 @@ A .NET 8 API for fetching real-time temperature and wind gust data from Swedish 
 
 ## Quick Start
 
+Requires the .NET 8 SDK.
+
+```bash
+dotnet run --project SmhiWeatherApi
+```
+
+The API starts on http://localhost:5175 and Swagger UI is at http://localhost:5175/swagger.
+
 All endpoints require `X-API-Key` header. Dev keys: `solita-ai-1`, `solita-development`
 
 In Swagger UI, click 🔒 Authorize at the top and enter a key.
